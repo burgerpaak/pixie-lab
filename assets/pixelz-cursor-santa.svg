@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="30" viewBox="0 0 26 30" shape-rendering="crispEdges">
+  <g transform="translate(2.6 2.8) rotate(-18.435)">
+    <path fill="#201c21" stroke="#201c21" stroke-width=".2" d="M-1 -1H6V4H16V26H-6V9H-1Z"/>
+    <path fill="red" d="M0 0H5V5H15V25H-5V10H0Z"/>
+    <rect x="-5" y="20" width="20" height="5" fill="white"/>
+  </g>
+</svg>
